@@ -1,0 +1,6 @@
+{
+  "name": "H9Loop Explorer Coach",
+  "description": "Step-by-step coaching agent for the Explorer lab. Verifies Python 3.10+, 34 lab files, 7 summary headings, 13 tests, and 14 checks with strict progress blocks and zero qualitative drift.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
